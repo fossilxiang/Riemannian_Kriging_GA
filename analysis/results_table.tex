@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{GA optimization results. Values are mean $\pm$ std over trials. Best per row in \textbf{bold}.}
+\label{tab:results}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Benchmark} & \textbf{Vanilla GA} & \textbf{Euclidean Kriging} & \textbf{Riemannian Kriging} \\
+\midrule
+Euclidean ℝ³ — Ackley & \textbf{0.046$\pm$0.061} & 1.781$\pm$1.410 & 1.490$\pm$1.477 \\
+Euclidean ℝ³ — Rastrigin & \textbf{0.966$\pm$1.278} & 7.377$\pm$4.222 & 7.953$\pm$5.102 \\
+Sphere S² — Ackley & \textbf{1.574$\pm$1.454} & 2.088$\pm$1.504 & 2.316$\pm$0.940 \\
+ — Geodesic_target & 0.000$\pm$0.000 & \textbf{-0.000$\pm$0.000} & -0.000$\pm$0.000 \\
+ — Harmonic_n4 & \textbf{4.025$\pm$0.132} & 4.084$\pm$0.217 & 4.085$\pm$0.218 \\
+Sphere S² — Rastrigin & \textbf{2.721$\pm$1.761} & 4.529$\pm$2.723 & 3.782$\pm$2.634 \\
+ — Vmf_mixture & -6.021$\pm$1.903 & \textbf{-6.224$\pm$1.798} & -2.433$\pm$1.797 \\
+\bottomrule
+\end{tabular}
+\end{table}

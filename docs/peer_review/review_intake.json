@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.0",
+  "review_id": "SWEVO-PRE-SUBMISSION-2026-001",
+  "material": {
+    "status": "unpublished_confidential",
+    "contains_personal_or_sensitive_data": false
+  },
+  "authorization": {
+    "basis": "author_request",
+    "documented": true,
+    "local_processing_authorized": true,
+    "external_processing_authorized": false
+  },
+  "reviewer": {
+    "capacity": "author_requested_reader",
+    "human_accountable": true,
+    "competence_areas": [
+      "evolutionary_computation",
+      "surrogate_modeling",
+      "riemannian_geometry",
+      "nonparametric_statistics"
+    ],
+    "competence_limits": [
+      "No independent hardware-in-the-loop robotic validation beyond analytical compliance benchmark",
+      "External publisher production proofs not yet available"
+    ],
+    "conflict_status": "none_identified",
+    "conflicts": []
+  },
+  "venue_policy": {
+    "checked": true,
+    "peer_review_model": "single_anonymized",
+    "confidential_editor_notes_supported": true
+  },
+  "ai_use": {
+    "policy": "permitted_with_disclosure",
+    "planned": "local_deterministic_tools",
+    "permission_confirmed": true,
+    "disclosure_planned": true
+  },
+  "handling": {
+    "local_only": true,
+    "external_service_use": false,
+    "data_reuse_permitted": false,
+    "retention_rule": "retain_per_venue_policy",
+    "deletion_or_retention_record_planned": true
+  },
+  "scope": {
+    "manuscript_type": "other",
+    "requested_focus": [
+      "claim_evidence_alignment",
+      "methods",
+      "statistics",
+      "reproducibility",
+      "journal_format_swevo"
+    ],
+    "out_of_scope": [
+      "editorial_decision"
+    ],
+    "specialist_review_needed": []
+  }
+}

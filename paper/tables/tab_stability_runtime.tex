@@ -1,0 +1,22 @@
+\begin{table*}[!tb]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Stability (interquartile range, IQR), variance equality test (Brown--Forsythe $p$-value, RK-EA vs.\ EK-GA), sample-efficiency FE savings relative to P-GA, and mean per-trial wall-clock runtime (s) across representative manifolds.}
+\label{tab:stability-runtime}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Problem} & \textbf{EK-GA IQR} & \textbf{RBO IQR} & \textbf{RK-EA IQR} & \textbf{BF $p$-val} & \textbf{FE Saving} & \textbf{RBO Time (s)} & \textbf{RK-EA Time (s)} \\
+\midrule
+$S^2$-vMF & 9.97e-05 & 5.97e-04 & \textbf{6.48e-07} & 0.323 & 73.3\% & 2.52 & \textbf{1.26} \\
+$S^5$-Ackley & \textbf{2.93e-03} & 0.075 & 0.024 & 1.53e-05 & 83.9\% & 5.64 & \textbf{2.64} \\
+$S^{10}$-Rosenbrock & 4.064 & \textbf{3.753} & 5.936 & 0.456 & 76.4\% & 20.94 & \textbf{9.96} \\
+$\text{Sym}^+(3)$-Ackley & 1.691 & 0.292 & \textbf{3.99e-03} & 8.00e-11 & 81.7\% & 5.41 & \textbf{2.13} \\
+$\text{Sym}^+(4)$-Rosenbrock & 24.01 & 10.94 & \textbf{8.696} & 0.039 & 80.4\% & 7.15 & \textbf{4.36} \\
+$SO(3)$-Wahba & 1.80e-06 & 5.15e-04 & \textbf{8.80e-07} & 0.233 & 85.8\% & 4.66 & \textbf{1.93} \\
+$S^2{\times}\text{Sym}^+(3)$ & 0.070 & 0.018 & \textbf{4.26e-04} & 0.054 & 85.0\% & 14.97 & \textbf{8.03} \\
+Eng: Robot-$SO(3){\times}\text{Sym}^+(3)$ & 0.325 & 0.016 & \textbf{3.86e-03} & 0.007 & 84.5\% & 26.64 & \textbf{14.12} \\
+\bottomrule
+\end{tabular}}
+\end{table*}

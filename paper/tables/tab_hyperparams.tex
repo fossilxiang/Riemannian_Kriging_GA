@@ -1,0 +1,29 @@
+\begin{table*}[!tb]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\caption{Consolidated algorithmic hyperparameters and experimental configuration across all evaluated methods.}
+\label{tab:hyperparams}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llp{10.5cm}}
+\toprule
+\textbf{Method / Component} & \textbf{Parameter} & \textbf{Value / Specification} \\
+\midrule
+\multirow{3}{*}{Common Protocol}
+ & True FE budgets $(B, n_{\text{init}})$ & $d \le 3$: $(120, 15\text{--}16)$; $d \in \{5,6\}$: $(180, 24)$; $d \in \{8,9\}$: $(220, 30\text{--}32)$; $d=10$: $(250, 36)$. \\
+ & Random seeds \& trials & Shared per-trial seed $1000 + 97t$ ($t=0,\dots,19$ main; 15 ablation; 12 sensitivity); geodesic maximin init. \\
+ & Software environment & Python 3.14.4, NumPy 2.4.5, SciPy 1.17.1 (pure vectorized CPU implementation, 6 parallel workers). \\
+\midrule
+P-GA & Population / operators & $\mu = \max(12, \min(20, n_{\text{init}}))$, 20\% elitism, binary tournament, ambient SBX ($p_c=0.85, \eta_c=15$), polynomial mutation ($p_m=1/D, \eta_m=15$), manifold projection. \\
+R-GA & Intrinsic operators & Same $(\mu, \text{elitism}, \text{tournament})$ as P-GA; geodesic crossover $t \sim \mathcal{U}[-0.2, 1.2]$; annealed tangent mutation $\sigma(\rho) = \frac{\operatorname{diam}(\M)}{\sqrt{d}}(0.28(1-0.8\rho)+0.02)$. \\
+RBF-SAEA & Surrogate \& infill & Cubic RBF ($r^3$) + linear tail ($\lambda_{\text{reg}}=10^{-6}$); batch $q=4$; 260 projected candidates/gen; cycling distance-merit weights $\{0.95, 0.80, 0.50, 0.25\}$. \\
+EK-GA & Ambient Kriging EA & Ambient Euclidean Mat\'ern-3/2 GP; identical maximin init, $G_{\text{in}}=4$ (90 cands/gen), and $q=4$ Adaptive Batch Portfolio as RK-EA; ambient SBX + local Gaussian + projection. \\
+RBO & Sequential manifold BO & Identical strictly PD Multi-Scale Spectral--Poisson / Log-Euclidean / ARD-Product GP; $q=1$; L-BFGS-B refit every 5 steps; multi-start EI ($150$ global + $90$ local + 2-step refinement). \\
+\midrule
+\multirow{3}{*}{\textbf{RK-EA (Ours)}}
+ & GP kernel \& MLE & Mat\'ern $\nu=3/2$, spectral order $L=25$, Poisson weight $\omega=0.5$; log-bounds $\ln\kappa \in [-3,3]$, $\ln\sigma_f \in [-3,2]$, $\ln\sigma_n \in [-10,-0.5]$; warm-started L-BFGS-B every 2 batches; base jitter $10^{-7}$. \\
+ & Inner Riemannian EA & $G_{\text{in}}=4$, $n_{\text{el}}=12$, 90 cands/gen (45\% G-SBX $\eta_c=10$, 40\% 4-tier tangent mutation, 15\% global/bridge); inner LCB $\beta_{\text{in}}(\rho) = 1.2(1-\rho)+0.15$. \\
+ & Adaptive Batch Portfolio & Batch $q=4$ (EI with $\xi=0.005\hat{\sigma}_y$, cosine A-LCB $\beta(\rho)\in[0.2,2.0]$, greedy $\hat{\mu}$, explorative LCB); repulsion $\delta_{\min}=10^{-4}\operatorname{diam}(\M)$, $\delta_{\text{batch}}(\rho)=\operatorname{diam}(\M)(0.08(1-0.7\rho)+0.005)$. \\
+\bottomrule
+\end{tabular}}
+\end{table*}

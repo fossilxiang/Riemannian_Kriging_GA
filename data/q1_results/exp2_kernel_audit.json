@@ -1,0 +1,1542 @@
+{
+  "pd_audit": [
+    {
+      "manifold": "S^2",
+      "kernel": "Naive Geo. RBF",
+      "violation_rate_pct": 80.0,
+      "worst_min_eig": -0.7395460408480565,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.02035923893446522,
+          "worst_min_eig": 0.0011994915557941418,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.00035628725621127545,
+          "worst_min_eig": 1.5211397989600566e-05,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": -3.053896331768185e-06,
+          "worst_min_eig": -5.9543069548127446e-06,
+          "violation_rate": 1.0
+        },
+        "1.0": {
+          "mean_min_eig": -0.003973190124071608,
+          "worst_min_eig": -0.004614875579771759,
+          "violation_rate": 1.0
+        },
+        "1.5": {
+          "mean_min_eig": -0.08525143108680636,
+          "worst_min_eig": -0.10397975681911537,
+          "violation_rate": 1.0
+        },
+        "2.0": {
+          "mean_min_eig": -0.621187783579231,
+          "worst_min_eig": -0.6856720316767297,
+          "violation_rate": 1.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.6708007631777899,
+          "worst_min_eig": -0.7395460408480565,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.5932087494992995,
+          "worst_min_eig": -0.654225993767604,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.41644185769308245,
+          "worst_min_eig": -0.4594676127879619,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.29385246505725604,
+          "worst_min_eig": -0.3242810004714116,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "S^2",
+      "kernel": "Naive Geo. Mat3/2",
+      "violation_rate_pct": 60.0,
+      "worst_min_eig": -0.34329995218656095,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.0711178242221284,
+          "worst_min_eig": 0.006133571518964033,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.015467833287097794,
+          "worst_min_eig": 0.001169930652767693,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.003514303743487769,
+          "worst_min_eig": 0.00026100374606278696,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.00125746677700708,
+          "worst_min_eig": 9.4570814156094e-05,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": -0.0046170319876139955,
+          "worst_min_eig": -0.006742298228997409,
+          "violation_rate": 1.0
+        },
+        "2.0": {
+          "mean_min_eig": -0.033652045496805,
+          "worst_min_eig": -0.038617103691940644,
+          "violation_rate": 1.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.07575792698122472,
+          "worst_min_eig": -0.09547826784677993,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.2155054378305747,
+          "worst_min_eig": -0.24489358065319866,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.3084602007340418,
+          "worst_min_eig": -0.34329995218656095,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.29734624840513935,
+          "worst_min_eig": -0.32958956740944073,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "S^2",
+      "kernel": "Geo. Exp (Mat1/2)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 0.0028897158529834367,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.2175897281777111,
+          "worst_min_eig": 0.07110296136644391,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.1140302585299136,
+          "worst_min_eig": 0.0359689673717357,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.06599648502703878,
+          "worst_min_eig": 0.020619953810777462,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.046350183169269366,
+          "worst_min_eig": 0.014446144753049167,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.030943879780612627,
+          "worst_min_eig": 0.009634941071931776,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.02320236212150459,
+          "worst_min_eig": 0.007226955165859877,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.01854469044962263,
+          "worst_min_eig": 0.005781531537206476,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.015434543485512342,
+          "worst_min_eig": 0.004817695863895399,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.01154279258584941,
+          "worst_min_eig": 0.003612727828832026,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 0.009207087324770798,
+          "worst_min_eig": 0.0028897158529834367,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^2",
+      "kernel": "Euclidean Mat3/2",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 8.230598100201742e-07,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.07115060776343578,
+          "worst_min_eig": 0.006137130619177692,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.015549448120585363,
+          "worst_min_eig": 0.0011744513033761523,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.0035609383997537982,
+          "worst_min_eig": 0.0002641510749590661,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.0012971565683132782,
+          "worst_min_eig": 9.632454659562021e-05,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.00039792440585576926,
+          "worst_min_eig": 2.9607524718589562e-05,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.0001700258112273964,
+          "worst_min_eig": 1.2663047860523947e-05,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 8.757937098456991e-05,
+          "worst_min_eig": 6.52594902427503e-06,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 5.085083972050887e-05,
+          "worst_min_eig": 3.7902230588366116e-06,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 2.1524327568118297e-05,
+          "worst_min_eig": 1.604812348650331e-06,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 1.1037644032941661e-05,
+          "worst_min_eig": 8.230598100201742e-07,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^2",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 1.1998571267816757e-07,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.05614936190355233,
+          "worst_min_eig": 0.0032218443464870133,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.014951918983126117,
+          "worst_min_eig": 0.000844064628521562,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.003635744462035041,
+          "worst_min_eig": 0.00021361475587158008,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.0012997748794884513,
+          "worst_min_eig": 7.754970152430186e-05,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.0003584916260456365,
+          "worst_min_eig": 2.154782185001977e-05,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.0001269429193099662,
+          "worst_min_eig": 7.656603362840265e-06,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 5.12252778989823e-05,
+          "worst_min_eig": 3.0961867405643e-06,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 2.2866635666282677e-05,
+          "worst_min_eig": 1.3839455890700273e-06,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 5.889240202848025e-06,
+          "worst_min_eig": 3.5694700046536223e-07,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 1.9782213995894127e-06,
+          "worst_min_eig": 1.1998571267816757e-07,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^2",
+      "kernel": "Spectral Riem. Heat (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 7.272084461487953e-15,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.04296019129141905,
+          "worst_min_eig": 0.0024333973587581785,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.004020141981248844,
+          "worst_min_eig": 0.0002933894453854442,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.00017576725400439053,
+          "worst_min_eig": 1.3019111869743538e-05,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 1.507439900868781e-05,
+          "worst_min_eig": 8.389924880806542e-07,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 5.054643808862439e-07,
+          "worst_min_eig": 2.0485838255424804e-08,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 2.555849295958064e-08,
+          "worst_min_eig": 9.203563800577666e-10,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 1.948074821692554e-09,
+          "worst_min_eig": 6.510238648405875e-11,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 2.0701639016465544e-10,
+          "worst_min_eig": 6.562724430287033e-12,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 4.976509512265175e-12,
+          "worst_min_eig": 1.4546460782761e-13,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 2.4754442006419294e-13,
+          "worst_min_eig": 7.272084461487953e-15,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^5",
+      "kernel": "Naive Geo. RBF",
+      "violation_rate_pct": 60.0,
+      "worst_min_eig": -0.2860197068695514,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.6370651085533148,
+          "worst_min_eig": 0.4092397495976461,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.1718074207419602,
+          "worst_min_eig": 0.08385844855367926,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.018707788885314287,
+          "worst_min_eig": 0.007699784502297235,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.0010357998563690495,
+          "worst_min_eig": 0.0005197528787543659,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": -0.0189146218187923,
+          "worst_min_eig": -0.02675052468453932,
+          "violation_rate": 1.0
+        },
+        "2.0": {
+          "mean_min_eig": -0.23248966888921907,
+          "worst_min_eig": -0.2603203897189492,
+          "violation_rate": 1.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.25567313957977933,
+          "worst_min_eig": -0.2860197068695514,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.22622406131175837,
+          "worst_min_eig": -0.2529742764536499,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.15832837472085817,
+          "worst_min_eig": -0.17698174081533333,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.1114611523020812,
+          "worst_min_eig": -0.12457015245523714,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "S^5",
+      "kernel": "Naive Geo. Mat3/2",
+      "violation_rate_pct": 40.0,
+      "worst_min_eig": -0.11956995078553424,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.6994289365730894,
+          "worst_min_eig": 0.5287970082026417,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.31696020702163274,
+          "worst_min_eig": 0.20124666597927493,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.1144232931025169,
+          "worst_min_eig": 0.06451584679369343,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.050194877720268094,
+          "worst_min_eig": 0.027072677998836222,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.017200163117608906,
+          "worst_min_eig": 0.009112559637706909,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.0064996651003948235,
+          "worst_min_eig": 0.0037774682553214584,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.011765252445534566,
+          "worst_min_eig": -0.022151899027022765,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.06011564613647049,
+          "worst_min_eig": -0.06810021145742541,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.105925981756733,
+          "worst_min_eig": -0.1187135542059375,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.10677808131277082,
+          "worst_min_eig": -0.11956995078553424,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "S^5",
+      "kernel": "Geo. Exp (Mat1/2)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 0.0343229003150863,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.7515217685920668,
+          "worst_min_eig": 0.6386557765690751,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.4874770776960344,
+          "worst_min_eig": 0.38792993223394734,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.3062650815160918,
+          "worst_min_eig": 0.23671506077883897,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.22057680963304685,
+          "worst_min_eig": 0.16888426110498017,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.14944499547599016,
+          "worst_min_eig": 0.113803627264725,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.11268418891615987,
+          "worst_min_eig": 0.08566617055643211,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.09031798824963364,
+          "worst_min_eig": 0.06863341371352658,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.07529948365423147,
+          "worst_min_eig": 0.05722676086159944,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.05643110334891464,
+          "worst_min_eig": 0.04292264314644782,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 0.04507623197843298,
+          "worst_min_eig": 0.0343229003150863,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^5",
+      "kernel": "Euclidean Mat3/2",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 0.00031337163173382487,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.6975118819293189,
+          "worst_min_eig": 0.5277594408533841,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.31623783493798896,
+          "worst_min_eig": 0.20128888633667177,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.1160114045812046,
+          "worst_min_eig": 0.06559093343749575,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.052247474173751626,
+          "worst_min_eig": 0.02809942028581745,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.01876945899649611,
+          "worst_min_eig": 0.009776602089459777,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.008611513807541164,
+          "worst_min_eig": 0.004430110026424162,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.004609558568540701,
+          "worst_min_eig": 0.002356910306382141,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.0027392304338528057,
+          "worst_min_eig": 0.0013958378569763894,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.0011894735802255442,
+          "worst_min_eig": 0.0006040653777242343,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 0.0006180165490216212,
+          "worst_min_eig": 0.00031337163173382487,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^5",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 3.679174634536043e-06,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.7470831753354154,
+          "worst_min_eig": 0.5873689021503073,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.4422902638157031,
+          "worst_min_eig": 0.30730780397856916,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.21207365969471592,
+          "worst_min_eig": 0.13220483147743178,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.10177167586603728,
+          "worst_min_eig": 0.05900679343858681,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.026523397683825334,
+          "worst_min_eig": 0.014393411932491475,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.00589234156778432,
+          "worst_min_eig": 0.0031064070661955597,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.001343232600006732,
+          "worst_min_eig": 0.0006984445040932768,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.0003565597129195579,
+          "worst_min_eig": 0.00018404072683329045,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 4.019367423906588e-05,
+          "worst_min_eig": 2.0602118046026625e-05,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 7.203806703197464e-06,
+          "worst_min_eig": 3.679174634536043e-06,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^5",
+      "kernel": "Spectral Riem. Heat (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 1.9349359843355654e-07,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.7668423602094736,
+          "worst_min_eig": 0.6218121536341458,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.4449587385431246,
+          "worst_min_eig": 0.2876656974129713,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.1628950436188882,
+          "worst_min_eig": 0.08580212347315895,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.05537511677143829,
+          "worst_min_eig": 0.024142146843548273,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.005017373394730497,
+          "worst_min_eig": 0.002127032094238882,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.00023108261200717228,
+          "worst_min_eig": 0.00010960045867364688,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 2.834619758765721e-05,
+          "worst_min_eig": 1.319037622234757e-05,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 8.776205972435145e-06,
+          "worst_min_eig": 4.190199305254356e-06,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 1.482315917532308e-06,
+          "worst_min_eig": 7.434690632874872e-07,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 3.737404400766349e-07,
+          "worst_min_eig": 1.9349359843355654e-07,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^10",
+      "kernel": "Naive Geo. RBF",
+      "violation_rate_pct": 52.0,
+      "worst_min_eig": -0.16540102441445081,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.9814752504476567,
+          "worst_min_eig": 0.9234520523807495,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.6351035251548705,
+          "worst_min_eig": 0.46518227048856664,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.16747237514144991,
+          "worst_min_eig": 0.12277330995842019,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.026085289582144983,
+          "worst_min_eig": 0.022025924605176214,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.0003740585494311943,
+          "worst_min_eig": -0.004126025284856987,
+          "violation_rate": 0.2
+        },
+        "2.0": {
+          "mean_min_eig": -0.12238026886014622,
+          "worst_min_eig": -0.14872951673935408,
+          "violation_rate": 1.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.13658747495584464,
+          "worst_min_eig": -0.16540102441445081,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.12093879800923561,
+          "worst_min_eig": -0.14642784205291826,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.08447497187780055,
+          "worst_min_eig": -0.1023261220278275,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.0593755356732669,
+          "worst_min_eig": -0.07194866186738916,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "S^10",
+      "kernel": "Naive Geo. Mat3/2",
+      "violation_rate_pct": 30.0,
+      "worst_min_eig": -0.06608376394503818,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.9578853006156727,
+          "worst_min_eig": 0.9027557199126118,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.6955718559986637,
+          "worst_min_eig": 0.574386526651741,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.3516083851848644,
+          "worst_min_eig": 0.27254816358850836,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.17949303526950994,
+          "worst_min_eig": 0.1386587806669713,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.07024392467336807,
+          "worst_min_eig": 0.054527339660978766,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.03310753576896473,
+          "worst_min_eig": 0.02574477737781268,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.013531647535105756,
+          "worst_min_eig": 0.008020540242406558,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.017810602809574493,
+          "worst_min_eig": -0.025910583110935664,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.04978927247625105,
+          "worst_min_eig": -0.0629346053680667,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.053372528960802176,
+          "worst_min_eig": -0.06608376394503818,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "S^10",
+      "kernel": "Geo. Exp (Mat1/2)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 0.0706393638001729,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.9421428478152531,
+          "worst_min_eig": 0.8956514857424114,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.7454551614576493,
+          "worst_min_eig": 0.668241455659529,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.518551317606203,
+          "worst_min_eig": 0.4531111037449854,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.3866403632214677,
+          "worst_min_eig": 0.3355063051813863,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.2676271066617975,
+          "worst_min_eig": 0.23126177254085803,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.20348059014120706,
+          "worst_min_eig": 0.17549249873114536,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.16374796732764613,
+          "worst_min_eig": 0.14107138958300902,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.13681069915456143,
+          "worst_min_eig": 0.1177915706972651,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.10271060697577054,
+          "worst_min_eig": 0.08839353471020232,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 0.08206647268213389,
+          "worst_min_eig": 0.0706393638001729,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^10",
+      "kernel": "Euclidean Mat3/2",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 0.00249938967287665,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.9554176658275952,
+          "worst_min_eig": 0.9000794420044818,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.6874077481696632,
+          "worst_min_eig": 0.5692977275592858,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.3510369834609862,
+          "worst_min_eig": 0.2722539196401902,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.1853378323648636,
+          "worst_min_eig": 0.14254599501184945,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.07639190485095519,
+          "worst_min_eig": 0.05920154377722853,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.03770117176602359,
+          "worst_min_eig": 0.02950742133965874,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.021102584200635457,
+          "worst_min_eig": 0.016654164012403612,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.01292213445274627,
+          "worst_min_eig": 0.010266269522145554,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.005825665733099818,
+          "worst_min_eig": 0.004673386700141151,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 0.003095172268655132,
+          "worst_min_eig": 0.00249938967287665,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^10",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 1.2370732896284868e-05,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.9709070244717465,
+          "worst_min_eig": 0.9319453458746015,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.7823758924274115,
+          "worst_min_eig": 0.6987887912948341,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.5271840933156692,
+          "worst_min_eig": 0.450595346436309,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.30371841094785124,
+          "worst_min_eig": 0.2446956334653432,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.04352909796892783,
+          "worst_min_eig": 0.03436823985494386,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.003818409751337893,
+          "worst_min_eig": 0.003189241633270416,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.0006559735864278828,
+          "worst_min_eig": 0.0005722397858386187,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.0002108695425795063,
+          "worst_min_eig": 0.00018720303299062856,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 4.830912515268097e-05,
+          "worst_min_eig": 3.839791116371456e-05,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 1.6943957199731106e-05,
+          "worst_min_eig": 1.2370732896284868e-05,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "S^10",
+      "kernel": "Spectral Riem. Heat (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 1.2323861180934214e-05,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.9709654214814438,
+          "worst_min_eig": 0.9319085050976392,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.7871840153063998,
+          "worst_min_eig": 0.7147012687133085,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.5733028150376753,
+          "worst_min_eig": 0.4992508660895751,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.41783451738427174,
+          "worst_min_eig": 0.31955379910532433,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.16704403532641077,
+          "worst_min_eig": 0.1194831343542386,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.0276581627588423,
+          "worst_min_eig": 0.02207087785007509,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.0019627403467222075,
+          "worst_min_eig": 0.0017370019960753446,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.00023663779783983314,
+          "worst_min_eig": 0.00019662110471337484,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 4.7601615768989015e-05,
+          "worst_min_eig": 3.763914649095694e-05,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 1.689871473160691e-05,
+          "worst_min_eig": 1.2323861180934214e-05,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "SO(3)",
+      "kernel": "Naive Geo. RBF",
+      "violation_rate_pct": 69.0,
+      "worst_min_eig": -0.7354895756578873,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.3456476002260115,
+          "worst_min_eig": 0.17895925674392393,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.08249335323622706,
+          "worst_min_eig": 0.04552315930704154,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.00960225765141169,
+          "worst_min_eig": 0.00420454354837469,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": -0.0007143740866716842,
+          "worst_min_eig": -0.001724472054568073,
+          "violation_rate": 0.9
+        },
+        "1.5": {
+          "mean_min_eig": -0.20243937717282906,
+          "worst_min_eig": -0.2160833982740874,
+          "violation_rate": 1.0
+        },
+        "2.0": {
+          "mean_min_eig": -0.6568484537736743,
+          "worst_min_eig": -0.6971528009624934,
+          "violation_rate": 1.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.6929097599484357,
+          "worst_min_eig": -0.7354895756578873,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.613605584118252,
+          "worst_min_eig": -0.6513361561860107,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.43374022292570935,
+          "worst_min_eig": -0.46041506278756084,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.307460481590672,
+          "worst_min_eig": -0.3263667968536067,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "SO(3)",
+      "kernel": "Naive Geo. Mat3/2",
+      "violation_rate_pct": 51.0,
+      "worst_min_eig": -0.4040378860074953,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.4680944387353779,
+          "worst_min_eig": 0.29644655195989744,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.18033706085516002,
+          "worst_min_eig": 0.102342830744739,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.06274375692427066,
+          "worst_min_eig": 0.034795201916446604,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.02765434970776809,
+          "worst_min_eig": 0.01524066623118009,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.0022700532900562067,
+          "worst_min_eig": -0.0023840010844685647,
+          "violation_rate": 0.1
+        },
+        "2.0": {
+          "mean_min_eig": -0.09530017954157348,
+          "worst_min_eig": -0.09970339495495385,
+          "violation_rate": 1.0
+        },
+        "2.5": {
+          "mean_min_eig": -0.26764494663675553,
+          "worst_min_eig": -0.28819014747487415,
+          "violation_rate": 1.0
+        },
+        "3.0": {
+          "mean_min_eig": -0.35505012820657406,
+          "worst_min_eig": -0.3787994262087358,
+          "violation_rate": 1.0
+        },
+        "4.0": {
+          "mean_min_eig": -0.38018650609924126,
+          "worst_min_eig": -0.4040378860074953,
+          "violation_rate": 1.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.34104207536739917,
+          "worst_min_eig": -0.36222567179904686,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "SO(3)",
+      "kernel": "Geo. Exp (Mat1/2)",
+      "violation_rate_pct": 10.0,
+      "worst_min_eig": -0.03651808493306134,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.594903454503858,
+          "worst_min_eig": 0.46626067506113633,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.36046565589671414,
+          "worst_min_eig": 0.26843171698885626,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.2214552282475461,
+          "worst_min_eig": 0.161912281470334,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.15842103514765785,
+          "worst_min_eig": 0.11524802409283162,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.10628099716701052,
+          "worst_min_eig": 0.07744860467805521,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.07877797463631228,
+          "worst_min_eig": 0.05805081431892504,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.061294432181415434,
+          "worst_min_eig": 0.046226523222366964,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.048127926608879226,
+          "worst_min_eig": 0.038208898716679415,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.006610465433437814,
+          "worst_min_eig": 0.0018027463566114438,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": -0.027721191542036654,
+          "worst_min_eig": -0.03651808493306134,
+          "violation_rate": 1.0
+        }
+      }
+    },
+    {
+      "manifold": "SO(3)",
+      "kernel": "Euclidean Mat3/2",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 0.0005327676632085544,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.649224430257086,
+          "worst_min_eig": 0.45455747719337475,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.30431419705685503,
+          "worst_min_eig": 0.17966778925406096,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.124652711777679,
+          "worst_min_eig": 0.06985177202209793,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.06209261177515605,
+          "worst_min_eig": 0.03441755935139447,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.02502409023022446,
+          "worst_min_eig": 0.013732847413323894,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.012295945682810377,
+          "worst_min_eig": 0.006692492629620459,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.006871716960810749,
+          "worst_min_eig": 0.003715711724903559,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.004202885803100844,
+          "worst_min_eig": 0.002261074785969474,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.001890140414121632,
+          "worst_min_eig": 0.0010097218235495156,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 0.0010017688396675797,
+          "worst_min_eig": 0.0005327676632085544,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "SO(3)",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 2.022692219569075e-05,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.45590984583711,
+          "worst_min_eig": 0.26628793346941526,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.1868299695498708,
+          "worst_min_eig": 0.10232913532207522,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.0681242363145814,
+          "worst_min_eig": 0.03703343680824407,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.030632276967565174,
+          "worst_min_eig": 0.01654893258179616,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.010379995978673687,
+          "worst_min_eig": 0.005570982882977161,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 0.004028375709631356,
+          "worst_min_eig": 0.002154681895269929,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 0.0016124207853637773,
+          "worst_min_eig": 0.0008604122236937954,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 0.0006670844457460411,
+          "worst_min_eig": 0.00035537888379377053,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 0.00013882516511225406,
+          "worst_min_eig": 7.381333874316617e-05,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 3.807982479411399e-05,
+          "worst_min_eig": 2.022692219569075e-05,
+          "violation_rate": 0.0
+        }
+      }
+    },
+    {
+      "manifold": "SO(3)",
+      "kernel": "Spectral Riem. Heat (Ours)",
+      "violation_rate_pct": 0.0,
+      "worst_min_eig": 3.07225501006384e-10,
+      "per_kappa": {
+        "0.2": {
+          "mean_min_eig": 0.44271258146668657,
+          "worst_min_eig": 0.24697005563673186,
+          "violation_rate": 0.0
+        },
+        "0.4": {
+          "mean_min_eig": 0.13389508982085535,
+          "worst_min_eig": 0.06937692930879501,
+          "violation_rate": 0.0
+        },
+        "0.7": {
+          "mean_min_eig": 0.030494809239336347,
+          "worst_min_eig": 0.016591163219593894,
+          "violation_rate": 0.0
+        },
+        "1.0": {
+          "mean_min_eig": 0.005645913539966105,
+          "worst_min_eig": 0.0024941419767380906,
+          "violation_rate": 0.0
+        },
+        "1.5": {
+          "mean_min_eig": 0.00024137384363362926,
+          "worst_min_eig": 8.511959308730157e-05,
+          "violation_rate": 0.0
+        },
+        "2.0": {
+          "mean_min_eig": 1.3480545332794451e-05,
+          "worst_min_eig": 4.5439469230060655e-06,
+          "violation_rate": 0.0
+        },
+        "2.5": {
+          "mean_min_eig": 1.5917630314908655e-06,
+          "worst_min_eig": 5.011161387868382e-07,
+          "violation_rate": 0.0
+        },
+        "3.0": {
+          "mean_min_eig": 2.633756760755989e-07,
+          "worst_min_eig": 7.851309978008654e-08,
+          "violation_rate": 0.0
+        },
+        "4.0": {
+          "mean_min_eig": 1.2838722534218706e-08,
+          "worst_min_eig": 3.6479831550333e-09,
+          "violation_rate": 0.0
+        },
+        "5.0": {
+          "mean_min_eig": 1.096103892823587e-09,
+          "worst_min_eig": 3.07225501006384e-10,
+          "violation_rate": 0.0
+        }
+      }
+    }
+  ],
+  "surrogate_accuracy": [
+    {
+      "benchmark": "S2_vMF_Mixture",
+      "kernel": "Euclidean Mat3/2",
+      "r2_mean": 0.9639356695073547,
+      "r2_std": 0.008689677887038151,
+      "rmse_mean": 0.28417308518527656,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S2_vMF_Mixture",
+      "kernel": "Naive Geo. Mat3/2",
+      "r2_mean": 0.9627660379555334,
+      "r2_std": 0.00899009351633282,
+      "rmse_mean": 0.2887134829885904,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S2_vMF_Mixture",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "r2_mean": 0.9641911032058073,
+      "r2_std": 0.008718149607098463,
+      "rmse_mean": 0.28307720268322284,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S5_GeoAckley",
+      "kernel": "Euclidean Mat3/2",
+      "r2_mean": 0.9252265515353519,
+      "r2_std": 0.015451428007153132,
+      "rmse_mean": 0.39807831733956234,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S5_GeoAckley",
+      "kernel": "Naive Geo. Mat3/2",
+      "r2_mean": 0.9164423884818399,
+      "r2_std": 0.01036436314448735,
+      "rmse_mean": 0.4224798351554432,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S5_GeoAckley",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "r2_mean": 0.9225473235008301,
+      "r2_std": 0.012797863226921792,
+      "rmse_mean": 0.406046653578676,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S10_GeoAckley",
+      "kernel": "Euclidean Mat3/2",
+      "r2_mean": 0.9160248314164565,
+      "r2_std": 0.01748733604778422,
+      "rmse_mean": 0.2874599143595463,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S10_GeoAckley",
+      "kernel": "Naive Geo. Mat3/2",
+      "r2_mean": 0.9249189588851477,
+      "r2_std": 0.013006836852938778,
+      "rmse_mean": 0.2730714687245789,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "S10_GeoAckley",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "r2_mean": 0.9069252880828834,
+      "r2_std": 0.01604961585553848,
+      "rmse_mean": 0.30376773907592175,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "SPD3_FrechetMean",
+      "kernel": "Euclidean Mat3/2",
+      "r2_mean": 0.9112018296799473,
+      "r2_std": 0.02748527381391676,
+      "rmse_mean": 0.9137434976176071,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "SPD3_FrechetMean",
+      "kernel": "Naive Geo. Mat3/2",
+      "r2_mean": 0.9961341111278736,
+      "r2_std": 0.0010306499965431523,
+      "rmse_mean": 0.19137480504475063,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "SPD3_FrechetMean",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "r2_mean": 0.9961341111278736,
+      "r2_std": 0.0010306499965431523,
+      "rmse_mean": 0.19137480504475063,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "SO3_WahbaMultiModal",
+      "kernel": "Euclidean Mat3/2",
+      "r2_mean": 0.9332198306481875,
+      "r2_std": 0.01132851281703081,
+      "rmse_mean": 0.10880262408346719,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "SO3_WahbaMultiModal",
+      "kernel": "Naive Geo. Mat3/2",
+      "r2_mean": 0.8894488445486332,
+      "r2_std": 0.05566270776579139,
+      "rmse_mean": 0.13747404311696815,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "SO3_WahbaMultiModal",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "r2_mean": 0.9347207647244226,
+      "r2_std": 0.01006591931750571,
+      "rmse_mean": 0.10759526726130934,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "Prod_S2xSPD3_Coupled",
+      "kernel": "Euclidean Mat3/2",
+      "r2_mean": 0.7103468082399942,
+      "r2_std": 0.04733355797220736,
+      "rmse_mean": 1.9259170858031918,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "Prod_S2xSPD3_Coupled",
+      "kernel": "Naive Geo. Mat3/2",
+      "r2_mean": 0.6199053886996423,
+      "r2_std": 0.1878963576112338,
+      "rmse_mean": 2.157354552363066,
+      "max_jitter": 1e-07
+    },
+    {
+      "benchmark": "Prod_S2xSPD3_Coupled",
+      "kernel": "Spectral Riem. Mat3/2 (Ours)",
+      "r2_mean": 0.8684128294978937,
+      "r2_std": 0.036855188952619765,
+      "rmse_mean": 1.2875585848425142,
+      "max_jitter": 1e-07
+    }
+  ]
+}

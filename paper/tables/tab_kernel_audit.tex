@@ -1,0 +1,28 @@
+\begin{table}[!tb]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Positive-definiteness (PD) audit across 100 random Gram matrices ($N=60$, $\kappa \in [0.2, 5.0]$) on positively curved manifolds. Non-zero violation rates and negative $\lambda_{\min}(K)$ confirm that naive geodesic substitution fails mathematical validity.}
+\label{tab:pd-audit}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llcc}
+\toprule
+\textbf{Manifold} & \textbf{Kernel} & \textbf{PD Viol. (\%)} & \textbf{Worst $\lambda_{\min}(K)$} \\
+\midrule
+$S^2$ & Naive Geo. RBF & 80.0 & -7.395e-01 \\
+$S^2$ & Naive Geo. Mat3/2 & 60.0 & -3.433e-01 \\
+$S^2$ & Geo. Exp (Mat1/2) & 0.0 & +2.890e-03 \\
+$S^2$ & \textbf{Multi-Scale Spec.-Pois. (Ours)} & \textbf{0.0} & \textbf{+1.200e-07} \\
+\midrule
+$S^{10}$ & Naive Geo. RBF & 52.0 & -1.654e-01 \\
+$S^{10}$ & Naive Geo. Mat3/2 & 30.0 & -6.608e-02 \\
+$S^{10}$ & Geo. Exp (Mat1/2) & 0.0 & +7.064e-02 \\
+$S^{10}$ & \textbf{Multi-Scale Spec.-Pois. (Ours)} & \textbf{0.0} & \textbf{+1.237e-05} \\
+\midrule
+$SO(3)$ & Naive Geo. RBF & 69.0 & -7.355e-01 \\
+$SO(3)$ & Naive Geo. Mat3/2 & 51.0 & -4.040e-01 \\
+$SO(3)$ & Geo. Exp (Mat1/2) & 10.0 & -3.652e-02 \\
+$SO(3)$ & \textbf{Multi-Scale Spec.-Pois. (Ours)} & \textbf{0.0} & \textbf{+2.023e-05} \\
+\bottomrule
+\end{tabular}}
+\end{table}

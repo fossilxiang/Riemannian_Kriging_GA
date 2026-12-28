@@ -1,0 +1,48 @@
+\begin{table*}[!tb]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Optimization performance (mean $\pm$ std over 20 independent trials under identical true FE budgets $B$). Symbols $+$, $=$, $-$ denote that \textbf{RK-EA} is statistically superior, not significantly different, or inferior to the corresponding baseline in rank/median stochastic dominance under the two-sided Mann--Whitney $U$ test with Holm--Bonferroni correction ($\alpha=0.05$). Lowest arithmetic mean per problem is in \textbf{bold} (note: on $S^2$-Harmonic, RK-EA attains a lower median than RBF-SAEA and RBO despite a higher mean due to 2--3 secondary-lobe trials; see Section~\ref{sec:exp-main}).}
+\label{tab:main-results}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Problem} & $d$ & $B$ & \textbf{P-GA} & \textbf{R-GA} & \textbf{RBF-SAEA} & \textbf{EK-GA} & \textbf{RBO} & \textbf{RK-EA (Ours)} \\
+\midrule
+\multicolumn{9}{l}{\textit{Sphere (Low-D)}} \\
+$S^2$-GeoTarget & 2 & 120 & 0.056$\pm$0.039 $^{+}$ & 0.051$\pm$0.037 $^{+}$ & \textbf{3.14e-04$\pm$1.46e-04} $^{-}$ & 4.87e-04$\pm$3.07e-04 $^{-}$ & 3.74e-03$\pm$1.97e-03 $^{=}$ & 2.51e-03$\pm$1.83e-03 \\
+$S^2$-Harmonic & 2 & 120 & 1.209$\pm$0.280 $^{+}$ & 1.024$\pm$0.035 $^{+}$ & \textbf{0.994$\pm$1.57e-05} $^{+}$ & 1.110$\pm$0.239 $^{=}$ & 0.994$\pm$2.46e-04 $^{+}$ & 1.111$\pm$0.238 \\
+$S^2$-vMF & 2 & 120 & 1.335$\pm$0.472 $^{+}$ & 1.159$\pm$0.395 $^{+}$ & 0.916$\pm$1.14e-04 $^{+}$ & 0.965$\pm$0.219 $^{+}$ & 0.917$\pm$4.67e-04 $^{+}$ & \textbf{0.916$\pm$1.05e-06} \\
+$S^2$-Ackley & 2 & 120 & 1.039$\pm$1.164 $^{+}$ & 0.522$\pm$0.489 $^{+}$ & 6.91e-04$\pm$4.25e-04 $^{-}$ & \textbf{6.85e-04$\pm$2.77e-04} $^{-}$ & 0.022$\pm$0.014 $^{+}$ & 0.011$\pm$7.94e-03 \\
+\midrule
+\multicolumn{9}{l}{\textit{Sphere (Mid-D)}} \\
+$S^5$-Ackley & 5 & 180 & 2.739$\pm$0.598 $^{+}$ & 2.045$\pm$0.530 $^{+}$ & 0.089$\pm$0.367 $^{-}$ & \textbf{6.32e-03$\pm$2.23e-03} $^{-}$ & 0.233$\pm$0.076 $^{+}$ & 0.028$\pm$0.012 \\
+$S^5$-Rastrigin & 5 & 180 & 13.29$\pm$4.465 $^{+}$ & 18.09$\pm$5.076 $^{+}$ & 7.867$\pm$4.271 $^{=}$ & \textbf{5.932$\pm$2.839} $^{=}$ & 6.360$\pm$2.854 $^{=}$ & 6.325$\pm$3.264 \\
+$S^5$-vMF & 5 & 180 & 1.975$\pm$0.528 $^{+}$ & 1.790$\pm$0.589 $^{=}$ & \textbf{1.177$\pm$0.489} $^{=}$ & 1.639$\pm$0.605 $^{=}$ & 1.284$\pm$0.565 $^{=}$ & 1.638$\pm$0.605 \\
+\midrule
+\multicolumn{9}{l}{\textit{Sphere (High-D)}} \\
+$S^{10}$-Ackley & 10 & 250 & 3.719$\pm$0.481 $^{+}$ & 2.709$\pm$0.330 $^{+}$ & 0.393$\pm$0.690 $^{-}$ & \textbf{0.027$\pm$9.87e-03} $^{-}$ & 0.837$\pm$0.284 $^{+}$ & 0.061$\pm$0.016 \\
+$S^{10}$-Rosenbrock & 10 & 250 & 146.6$\pm$83.48 $^{+}$ & 73.43$\pm$20.81 $^{+}$ & 43.12$\pm$20.91 $^{+}$ & \textbf{4.471$\pm$5.092} $^{=}$ & 8.649$\pm$3.764 $^{+}$ & 5.815$\pm$8.063 \\
+\midrule
+\multicolumn{9}{l}{\textit{SPD Manifold}} \\
+$\text{Sym}^+(3)$-Fr\'echet & 6 & 180 & 1.651$\pm$0.261 $^{+}$ & 1.345$\pm$0.120 $^{+}$ & 1.153$\pm$5.05e-03 $^{+}$ & 1.155$\pm$5.70e-03 $^{+}$ & 1.152$\pm$2.56e-03 $^{+}$ & \textbf{1.148$\pm$1.01e-03} \\
+$\text{Sym}^+(3)$-Ackley & 6 & 180 & 3.167$\pm$0.519 $^{+}$ & 2.425$\pm$0.419 $^{+}$ & 1.532$\pm$0.789 $^{+}$ & 1.388$\pm$0.971 $^{+}$ & 0.781$\pm$0.243 $^{+}$ & \textbf{0.016$\pm$3.33e-03} \\
+$\text{Sym}^+(3)$-Rastrigin & 6 & 180 & 21.04$\pm$6.089 $^{+}$ & 22.03$\pm$4.941 $^{+}$ & 14.37$\pm$3.385 $^{+}$ & 13.07$\pm$5.859 $^{+}$ & 8.805$\pm$4.206 $^{=}$ & \textbf{8.467$\pm$4.251} \\
+$\text{Sym}^+(4)$-Rosenbrock & 10 & 250 & 318.4$\pm$148.6 $^{+}$ & 139.4$\pm$40.45 $^{+}$ & 119.5$\pm$79.34 $^{+}$ & 77.52$\pm$47.80 $^{+}$ & 20.62$\pm$12.04 $^{+}$ & \textbf{12.41$\pm$9.802} \\
+\midrule
+\multicolumn{9}{l}{\textit{Rotation Group}} \\
+$SO(3)$-Wahba & 3 & 120 & 1.638$\pm$0.258 $^{+}$ & 1.031$\pm$0.021 $^{+}$ & 1.000$\pm$4.56e-05 $^{+}$ & \textbf{1.000$\pm$9.39e-07} $^{=}$ & 1.001$\pm$3.49e-04 $^{+}$ & 1.000$\pm$6.36e-07 \\
+$SO(3)$-Ackley & 3 & 120 & 3.227$\pm$0.656 $^{+}$ & 1.064$\pm$0.572 $^{+}$ & 0.423$\pm$0.907 $^{-}$ & \textbf{1.98e-03$\pm$5.97e-04} $^{-}$ & 0.050$\pm$0.021 $^{+}$ & 0.016$\pm$8.29e-03 \\
+\midrule
+\multicolumn{9}{l}{\textit{Product Manifold}} \\
+$S^2{\times}\text{Sym}^+(3)$ & 8 & 220 & 2.659$\pm$1.168 $^{+}$ & 0.794$\pm$0.291 $^{+}$ & 0.377$\pm$0.611 $^{+}$ & 0.200$\pm$0.368 $^{+}$ & 0.044$\pm$0.013 $^{+}$ & \textbf{2.27e-03$\pm$7.14e-03} \\
+\midrule
+\multicolumn{9}{l}{\textit{Engineering}} \\
+Eng: Robot-$SO(3){\times}\text{Sym}^+(3)$ & 9 & 220 & 6.023$\pm$1.911 $^{+}$ & 1.497$\pm$0.380 $^{+}$ & 1.029$\pm$0.705 $^{+}$ & 0.606$\pm$0.659 $^{+}$ & 0.059$\pm$0.015 $^{+}$ & \textbf{3.51e-03$\pm$3.00e-03} \\
+Eng: Sensors-$(S^2)^4$ & 8 & 220 & 2.333$\pm$0.057 $^{+}$ & 2.276$\pm$0.035 $^{+}$ & 2.186$\pm$0.027 $^{=}$ & 2.187$\pm$0.028 $^{=}$ & 2.180$\pm$0.022 $^{=}$ & \textbf{2.173$\pm$0.024} \\
+\midrule
+W / T / L (RK-EA vs.) & -- & -- & 18/0/0 & 17/1/0 & 10/3/5 & 7/6/5 & 13/5/0 & -- \\
+\textbf{Avg. Friedman Rank} & -- & -- & 5.89 & 5.00 & 3.00 & 2.44 & 2.78 & \textbf{1.89} \\
+\bottomrule
+\end{tabular}}
+\end{table*}

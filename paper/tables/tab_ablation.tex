@@ -1,0 +1,23 @@
+\begin{table*}[!tb]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Ablation study (mean $\pm$ std over 15 trials) dissecting kernel positive definiteness, spectral-Poisson completion, intrinsic geodesic operators, and adaptive batch infill across six diverse manifold benchmarks.}
+\label{tab:ablation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Variant} & $S^2$-vMF & $S^5$-Ackley & $S^{10}$-Ackley & $\mathrm{Sym}^+(3)$-Ack & $SO(3)$-Wahba & Robot-$SO(3){\times}\mathrm{Sym}^+$ & \textbf{Avg. Rank} \\
+\midrule
+Euc.K + Amb.Op & 0.916$\pm$6.36e-05 & \textbf{6.68e-03$\pm$2.36e-03} & 0.026$\pm$7.14e-03 & 1.521$\pm$0.950 & 1.000$\pm$3.87e-07 & 0.961$\pm$1.225 & 5.00 \\
+Euc.K + Riem.Op & 0.916$\pm$9.96e-06 & 9.95e-03$\pm$2.27e-03 & \textbf{0.020$\pm$4.76e-03} & 1.298$\pm$1.006 & 1.000$\pm$2.24e-06 & 0.166$\pm$0.116 & 5.00 \\
+Riem.K + Amb.Op & \textbf{0.916$\pm$1.65e-07} & 0.032$\pm$0.017 & 0.087$\pm$0.040 & 0.223$\pm$0.523 & \textbf{1.000$\pm$1.97e-07} & 0.022$\pm$0.012 & 4.50 \\
+NaiveGeo.K + Riem.Op & 0.916$\pm$9.98e-05 & 0.108$\pm$0.300 & 0.164$\pm$0.375 & \textbf{0.015$\pm$2.33e-03} & 1.001$\pm$1.82e-03 & 0.761$\pm$0.740 & 7.17 \\
+TruncSpec.K + Riem.Op & 0.916$\pm$5.77e-07 & 0.035$\pm$0.011 & 0.063$\pm$0.015 & 0.015$\pm$2.33e-03 & 1.000$\pm$1.25e-06 & \textbf{2.95e-03$\pm$2.30e-03} & 3.67 \\
+RK-EA (Mean) & 0.916$\pm$4.69e-07 & 0.027$\pm$9.36e-03 & 0.062$\pm$0.019 & 0.017$\pm$7.08e-03 & 1.000$\pm$1.24e-06 & 4.34e-03$\pm$3.87e-03 & 4.17 \\
+RK-EA (EI) & 0.917$\pm$6.37e-04 & 0.123$\pm$0.124 & 0.418$\pm$0.330 & 0.356$\pm$0.348 & 1.000$\pm$1.46e-04 & 9.64e-03$\pm$2.51e-03 & 7.83 \\
+RK-EA (A-LCB) & 0.916$\pm$5.24e-07 & 0.025$\pm$0.011 & 0.055$\pm$0.014 & 0.016$\pm$3.87e-03 & 1.000$\pm$1.09e-06 & 6.56e-03$\pm$0.012 & 4.17 \\
+\textbf{RK-EA (Full)} & 0.916$\pm$7.03e-07 & 0.026$\pm$0.013 & 0.062$\pm$0.013 & 0.015$\pm$2.33e-03 & 1.000$\pm$9.90e-07 & 5.81e-03$\pm$6.72e-03 & \textbf{3.50} \\
+\bottomrule
+\end{tabular}}
+\end{table*}

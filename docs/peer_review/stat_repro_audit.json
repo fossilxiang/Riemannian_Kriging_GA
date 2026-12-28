@@ -1,0 +1,34 @@
+{
+  "schema_version": "2.0",
+  "checklist_id": "STAT-REPRO-SWEVO-2026-001",
+  "study_design": "other",
+  "specialist_review": {
+    "needed": "no",
+    "areas": [],
+    "requested": false
+  },
+  "items": [
+    {"id": "question.estimand_alignment", "category": "question", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-1", "Sec-5.1"], "note": "Equal-FE-budget minimization on manifolds clearly stated", "requested_action": ""},
+    {"id": "design.unit_and_independence", "category": "design", "applicability": "applicable", "status": "partly_documented", "evidence_locations": ["Sec-5.2"], "note": "Shared initial-design seed across algorithms per trial should be explicitly disclosed", "requested_action": "Document exact seed scheme (1000 + 97*t) and shared maximin initial design in Section 5.2"},
+    {"id": "design.sample_size_precision", "category": "design", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-5.2", "Tab-2"], "note": "20 trials main, 15 ablation, 12 sensitivity with mean, std, median, and IQR reported", "requested_action": ""},
+    {"id": "design.allocation_randomization", "category": "design", "applicability": "not_applicable", "status": "not_applicable", "evidence_locations": [], "note": "Deterministic benchmark suite with controlled RNG seeds", "requested_action": ""},
+    {"id": "design.blinding", "category": "design", "applicability": "not_applicable", "status": "not_applicable", "evidence_locations": [], "note": "Automated algorithmic benchmark without human raters", "requested_action": ""},
+    {"id": "data.inclusion_exclusion", "category": "data", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-5.1", "Tab-2"], "note": "All 18 benchmarks and all 20 trials per configuration included with zero exclusions", "requested_action": ""},
+    {"id": "data.missing_data", "category": "data", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["data/q1_results"], "note": "Zero missing trials across 2160 main + 810 ablation + 288 sensitivity runs", "requested_action": ""},
+    {"id": "data.outliers_transformations", "category": "data", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-6.2.4"], "note": "Multimodal lobe outliers on S2-Harmonic explicitly analyzed via mean vs median", "requested_action": ""},
+    {"id": "analysis.prespecification", "category": "analysis", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-5.2"], "note": "Fixed budgets and benchmark registry defined prior to execution", "requested_action": ""},
+    {"id": "analysis.method_design_alignment", "category": "analysis", "applicability": "applicable", "status": "partly_documented", "evidence_locations": ["Tab-2"], "note": "Table 2 bolds mean while Mann-Whitney U tests rank/median dominance; caption says equivalent", "requested_action": "Clarify rank/median basis of Mann-Whitney U and replace equivalent with not significantly different"},
+    {"id": "analysis.assumptions_diagnostics", "category": "analysis", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-5.2", "Sec-6.1"], "note": "Nonparametric Friedman/Nemenyi, Mann-Whitney U, and Brown-Forsythe avoid Gaussianity assumptions", "requested_action": ""},
+    {"id": "analysis.multiplicity", "category": "analysis", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-5.2", "Tab-2"], "note": "Holm-Bonferroni step-down correction applied per benchmark across 5 pairwise comparisons", "requested_action": ""},
+    {"id": "analysis.clustering_repeated_measures", "category": "analysis", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Fig-4"], "note": "Friedman repeated-measures rank test accounts for blocking across 18 benchmark problems", "requested_action": ""},
+    {"id": "results.effect_sizes_uncertainty", "category": "results", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Tab-2", "Tab-3", "Fig-3"], "note": "Reports mean, std, median, IQR, fold-improvements, and FE savings", "requested_action": ""},
+    {"id": "results.denominators_flow", "category": "results", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Tab-1", "Tab-2", "Tab-4"], "note": "All trial counts (20/15/12) and Gram matrix counts (400) reconciled", "requested_action": ""},
+    {"id": "results.complete_outcomes_harms", "category": "results", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-6.2.3", "Sec-7"], "note": "Honest reporting of S^d local funnel parity with EK-GA and cubic GP scaling limits", "requested_action": ""},
+    {"id": "reproducibility.data_materials_access", "category": "reproducibility", "applicability": "applicable", "status": "missing", "evidence_locations": ["End-Matter"], "note": "Missing formal Data/Code Availability and Elsevier mandatory statements", "requested_action": "Add CRediT, Competing Interest, and Data/Code Availability statements"},
+    {"id": "reproducibility.code_environment_parameters", "category": "reproducibility", "applicability": "applicable", "status": "partly_documented", "evidence_locations": ["Sec-4", "Sec-5.2"], "note": "Baseline and GP optimizer hyperparameters scattered; software/hardware versions incomplete", "requested_action": "Add consolidated Hyperparameter Table and report exact Python/NumPy/SciPy versions"},
+    {"id": "reproducibility.provenance_versions", "category": "reproducibility", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["data/q1_results"], "note": "JSON checkpoints and automated table generation ensure provenance", "requested_action": ""},
+    {"id": "ethics.approval_consent_governance", "category": "ethics", "applicability": "not_applicable", "status": "not_applicable", "evidence_locations": [], "note": "Pure computational optimization study without human/animal subjects", "requested_action": ""},
+    {"id": "interpretation.claim_evidence_causality", "category": "interpretation", "applicability": "applicable", "status": "partly_documented", "evidence_locations": ["Prop-1", "Abstract"], "note": "Proposition 1 states >10x tuning speedup whereas measured end-to-end GP fit+predict speedup is 4.7x", "requested_action": "Distinguish kernel-contraction speedup (>10x) from end-to-end GP fit speedup (4.7x)"},
+    {"id": "integrity.deviations_selective_reporting", "category": "integrity", "applicability": "applicable", "status": "verified_present", "evidence_locations": ["Sec-6.2"], "note": "All 18 benchmarks reported transparently without cherry-picking", "requested_action": ""}
+  ]
+}
